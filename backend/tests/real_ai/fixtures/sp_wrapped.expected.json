@@ -1,0 +1,48 @@
+{
+  "tags": [
+    "printed",
+    "spare_parts"
+  ],
+  "header": {
+    "supplier_name": "Malwa Motor Parts",
+    "invoice_number": "MMP/2026/0731",
+    "purchase_date": "2026-12-03"
+  },
+  "items": [
+    {
+      "name": "Front Shock Absorber Assy LH - Hero Splendor Plus",
+      "sku": "FD-7731",
+      "quantity": 2,
+      "purchase_price": 1450.0,
+      "gst_rate": 28
+    },
+    {
+      "name": "Front Shock Absorber Assy RH - Hero Splendor Plus",
+      "sku": "FD-7713",
+      "quantity": 2,
+      "purchase_price": 1450.0,
+      "gst_rate": 28
+    },
+    {
+      "name": "Drive Chain Sprocket Kit 428H 120L - Bajaj Pulsar 150",
+      "sku": "CH-5520",
+      "quantity": 5,
+      "purchase_price": 1320.0,
+      "gst_rate": 28
+    },
+    {
+      "name": "Headlamp Bulb H4 12V 35/35W",
+      "sku": "HL-0904",
+      "quantity": 20,
+      "purchase_price": 95.0,
+      "gst_rate": 28
+    },
+    {
+      "name": "Tubeless Tyre 90/90-12 54J Rear",
+      "sku": "TY-1802",
+      "quantity": 4,
+      "purchase_price": 2150.0,
+      "gst_rate": 28
+    }
+  ]
+}

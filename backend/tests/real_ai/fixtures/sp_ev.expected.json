@@ -1,0 +1,49 @@
+{
+  "tags": [
+    "printed",
+    "spare_parts",
+    "ev"
+  ],
+  "header": {
+    "supplier_name": "VoltEdge EV Components",
+    "invoice_number": "VEC/INT/00957",
+    "purchase_date": "2026-11-25"
+  },
+  "items": [
+    {
+      "name": "BMS 48V 30A Smart",
+      "sku": "EV-BMS-48",
+      "quantity": 6,
+      "purchase_price": 3250.0,
+      "gst_rate": 18
+    },
+    {
+      "name": "Motor Controller 60V 1500W",
+      "sku": "EV-CTRL-60",
+      "quantity": 4,
+      "purchase_price": 4100.0,
+      "gst_rate": 18
+    },
+    {
+      "name": "Hub Motor 12 inch 1000W",
+      "sku": "EV-HUB-12",
+      "quantity": 3,
+      "purchase_price": 9800.0,
+      "gst_rate": 18
+    },
+    {
+      "name": "Charger 48V 5A",
+      "sku": "EV-CHG-48",
+      "quantity": 8,
+      "purchase_price": 1450.0,
+      "gst_rate": 18
+    },
+    {
+      "name": "DC-DC Converter 60V-12V",
+      "sku": "EV-DCDC-60",
+      "quantity": 10,
+      "purchase_price": 780.0,
+      "gst_rate": 18
+    }
+  ]
+}

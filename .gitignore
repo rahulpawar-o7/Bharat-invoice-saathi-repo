@@ -1,0 +1,11 @@
+.env
+*.env
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.venv/
+node_modules/
+backend/tests/real_ai/fixtures/last_report.json
+*.backup
+*.corrupted-backup

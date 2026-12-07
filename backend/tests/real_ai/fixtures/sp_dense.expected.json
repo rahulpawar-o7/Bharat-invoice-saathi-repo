@@ -1,0 +1,76 @@
+{
+  "tags": [
+    "printed",
+    "spare_parts"
+  ],
+  "header": {
+    "supplier_name": "Raj Brothers Auto",
+    "invoice_number": "RBA/1920",
+    "purchase_date": "2026-11-18"
+  },
+  "items": [
+    {
+      "name": "Air Filter Element",
+      "sku": "AF-3301",
+      "quantity": 6,
+      "purchase_price": 150.0,
+      "gst_rate": 28
+    },
+    {
+      "name": "Fuel Filter",
+      "sku": "FB-1120",
+      "quantity": 10,
+      "purchase_price": 105.0,
+      "gst_rate": 28
+    },
+    {
+      "name": "Brake Shoe Set Rear",
+      "sku": "BR-8801",
+      "quantity": 8,
+      "purchase_price": 255.0,
+      "gst_rate": 28
+    },
+    {
+      "name": "Clutch Plate Set",
+      "sku": "CK-2207",
+      "quantity": 5,
+      "purchase_price": 640.0,
+      "gst_rate": 28
+    },
+    {
+      "name": "Handle Bar Grip Pair",
+      "sku": "HB-4415",
+      "quantity": 12,
+      "purchase_price": 160.0,
+      "gst_rate": 28
+    },
+    {
+      "name": "Rear View Mirror Set",
+      "sku": "MR-0551",
+      "quantity": 6,
+      "purchase_price": 300.0,
+      "gst_rate": 28
+    },
+    {
+      "name": "Battery 12V 5Ah",
+      "sku": "BT-1209",
+      "quantity": 4,
+      "purchase_price": 1180.0,
+      "gst_rate": 28
+    },
+    {
+      "name": "Throttle Cable",
+      "sku": "CB-7742",
+      "quantity": 15,
+      "purchase_price": 120.0,
+      "gst_rate": 28
+    },
+    {
+      "name": "Gasket Kit Full",
+      "sku": "GK-3318",
+      "quantity": 3,
+      "purchase_price": 410.0,
+      "gst_rate": 28
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "tags": [
+    "printed",
+    "low_quality",
+    "blur"
+  ],
+  "header": {
+    "supplier_name": "Gupta Traders",
+    "invoice_number": "GT/26-27/0418",
+    "purchase_date": "2026-10-20"
+  },
+  "items": [
+    {
+      "name": "Parle-G Biscuits 800g",
+      "quantity": 24,
+      "purchase_price": 62.0,
+      "unit": "pc",
+      "gst_rate": 5
+    },
+    {
+      "name": "Tata Salt 1kg",
+      "quantity": 40,
+      "purchase_price": 22.5,
+      "unit": "pc",
+      "gst_rate": 0
+    },
+    {
+      "name": "Fortune Sunflower Oil 1L",
+      "quantity": 12,
+      "purchase_price": 118.0,
+      "unit": "pc",
+      "gst_rate": 5
+    },
+    {
+      "name": "Basmati Rice",
+      "quantity": 25.5,
+      "purchase_price": 82.0,
+      "unit": "kg",
+      "gst_rate": 0
+    },
+    {
+      "name": "Surf Excel Easy Wash 1kg",
+      "quantity": 6,
+      "purchase_price": 210.0,
+      "unit": "pc",
+      "gst_rate": 18
+    },
+    {
+      "name": "Haldi Powder 100g",
+      "quantity": 30,
+      "purchase_price": 28.0,
+      "unit": "pc",
+      "gst_rate": 5
+    }
+  ]
+}

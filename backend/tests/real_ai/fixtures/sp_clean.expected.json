@@ -1,0 +1,61 @@
+{
+  "tags": [
+    "printed",
+    "spare_parts"
+  ],
+  "header": {
+    "supplier_name": "Sharma Auto Spares",
+    "invoice_number": "SAS/26-27/1182",
+    "purchase_date": "2026-11-12"
+  },
+  "items": [
+    {
+      "name": "Brake Pad Set Front",
+      "sku": "BP-4471",
+      "quantity": 4,
+      "purchase_price": 850.0,
+      "unit": "pc",
+      "gst_rate": 28
+    },
+    {
+      "name": "Oil Filter",
+      "sku": "OF-2210",
+      "quantity": 10,
+      "purchase_price": 145.0,
+      "unit": "pc",
+      "gst_rate": 18
+    },
+    {
+      "name": "Spark Plug",
+      "sku": "SP-1187",
+      "quantity": 12,
+      "purchase_price": 310.0,
+      "unit": "pc",
+      "gst_rate": 28
+    },
+    {
+      "name": "Wheel Bearing Rear",
+      "sku": "WB-9042",
+      "quantity": 2,
+      "purchase_price": 1200.0,
+      "unit": "pc",
+      "gst_rate": 28
+    },
+    {
+      "name": "Clutch Cable",
+      "sku": "CL-3305",
+      "quantity": 8,
+      "purchase_price": 175.0,
+      "unit": "pc",
+      "gst_rate": 28
+    },
+    {
+      "name": "Engine Oil 20W-40",
+      "sku": "EO-1040",
+      "quantity": 18.5,
+      "purchase_price": 410.0,
+      "unit": "ltr",
+      "gst_rate": 18
+    }
+  ]
+}
