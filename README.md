@@ -1,7 +1,7 @@
 # Bharat Invoice Saathi
 
 AI-assisted purchase-invoice processing for Indian small businesses (retailers, wholesalers, vehicle / EV spare-parts dealers).
-Built for the **NeuraViz AI Challenge 2026-27, Stage 3 (Proof of Concept)** by Rahul Pawar.
+Built for the **NeuraViz AI Challenge 2026-27, Stage 3 (Proof of Concept)** by me.
 
 > **Principle:** AI proposes the data, deterministic validation checks it, a human approves it before stock changes.
 > Uncertain values are flagged, never silently guessed.
